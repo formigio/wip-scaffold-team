@@ -16,23 +16,45 @@ Each team member maintains their WIP personal system locally, and the Team WIP a
 
 ### 1. Create the Team WIP Repository
 
+**Option A: Clone the Scaffold (Recommended)**
+
 ```bash
-# Create a new directory for the team project
-mkdir team-project-name
+# Clone the official scaffold
+git clone git@github.com:formigio/wip-scaffold-team.git team-project-name
 cd team-project-name
 
-# Use the scaffold as a template
-cp -r /path/to/wip/shared/wip-scaffold-team/* .
-
-# Initialize git
+# Remove the scaffold's git history and start fresh
+rm -rf .git
 git init
 git add .
 git commit -m "Initial team WIP setup"
 
-# Create remote repository (GitHub, GitLab, etc.)
+# Create your remote repository (GitHub, GitLab, etc.)
 # Then push
 git remote add origin git@github.com:org/team-project-name.git
 git branch -M main
+git push -u origin main
+```
+
+**Option B: Copy from Local Scaffold**
+
+```bash
+# If you have wip locally
+mkdir team-project-name
+cp -r /path/to/wip/shared/wip-scaffold-team/* team-project-name/
+cd team-project-name
+
+# Already has .git, so either:
+# 1. Keep the history: just update remote
+git remote set-url origin git@github.com:org/team-project-name.git
+git push -u origin main
+
+# 2. Or start fresh:
+rm -rf .git
+git init
+git add .
+git commit -m "Initial team WIP setup"
+git remote add origin git@github.com:org/team-project-name.git
 git push -u origin main
 ```
 
