@@ -4,10 +4,10 @@
 
 ## Project Information
 
-**Project Name:** Team Project Name
-**Description:** Brief description of the team project and its goals
-**Created:** YYYY-MM-DD
-**Repository:** git@github.com:org/repo.git
+**Project Name:** WIP Team Scaffold
+**Description:** Template repository for Formigio WIP team collaboration projects
+**Created:** 2025-12-03
+**Repository:** git@github.com:formigio/wip-scaffold-team.git
 
 ## Team Members
 
