@@ -1,0 +1,17 @@
+# Identity file (each team member creates their own locally)
+.me
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
